@@ -1,0 +1,23 @@
+/* Main screen */
+"btn_bogs"         = "BOGS";
+"btn_lucky"        = "BOG OF THE DAY  —  I'm Feeling Lucky";
+
+/* Browse screen */
+"swipe_hint"       = "SWIPE TO VIEW BOGS";
+"page_counter"     = "%d of %d";
+"btn_send"         = "SEND THIS BOG TO A FRIEND";
+
+/* Luck screen */
+"btn_next"         = "NEXT";
+
+/* Share */
+"share_subject"    = "Greetings from The House of Bog";
+"share_body"       = "Get The House of Bog on the App Store: https://apps.apple.com/app/the-house-of-bog";
+
+/* Accessibility */
+"a11y_browse_hint" = "Swipe through all House of Bog postcards";
+"a11y_lucky_hint"  = "Shows a random House of Bog postcard";
+"a11y_send_hint"   = "Share this bog as a postcard";
+"a11y_next_hint"   = "Show a different random bog";
+"a11y_postcard"    = "Postcard: %@";
+"a11y_page"        = "Bog %d of %d";
